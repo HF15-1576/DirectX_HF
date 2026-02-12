@@ -110,6 +110,8 @@ public:
 	///</summary>
     MeshData CreateQuad(float x, float y, float w, float h, float depth);
 	void Subdivide(MeshData& meshData);
+
+	MeshData CreatePyramid(float width, float depth, float height);
 private:
 	
     Vertex MidPoint(const Vertex& v0, const Vertex& v1);
